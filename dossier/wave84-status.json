@@ -1,0 +1,9 @@
+{
+  "job": "EMBRYO-07-13",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:embryo:human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The CS07\u2013CS13 portfolio shows primitive streak, neurulation, somites and a looping embryonic heart tube.",
+  "openScope": "Donor-specific dating, transitions between samples and expert developmental applicability remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2"
+}

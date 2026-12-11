@@ -1,0 +1,2221 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2",
+  "handoff_bytes": 61162,
+  "handoff_sha256": "975d4e6db7e336b2a0be38d46a7588f018306d39a6106c31365c5de0da1b56ef",
+  "checked_at": "2026-11-29T13:05:11.278186+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\author.py",
+      "bytes": 78953,
+      "sha256": "41337e92649dad8b0e8db898fdaec8fa012011beee10610c520484c7eec8c5eb",
+      "claimed": "41337e92649dad8b0e8db898fdaec8fa012011beee10610c520484c7eec8c5eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\stages.py",
+      "bytes": 8150,
+      "sha256": "36ba018bb85891a4d1c97480994ba9e0d9b59c22e189b0daf3a2fe7f1307c4b2",
+      "claimed": "36ba018bb85891a4d1c97480994ba9e0d9b59c22e189b0daf3a2fe7f1307c4b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 790656,
+      "sha256": "e54a0096acd40ca4eb685efba1f6f27a7b2daec24168fe6a776221a13b9dc046",
+      "claimed": "e54a0096acd40ca4eb685efba1f6f27a7b2daec24168fe6a776221a13b9dc046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.sdfb",
+      "bytes": 339904,
+      "sha256": "52978344b2f07bfb38eb2c780b624c517129675fc190d5d8211787a73d564678",
+      "claimed": "52978344b2f07bfb38eb2c780b624c517129675fc190d5d8211787a73d564678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.hmc",
+      "bytes": 35729651,
+      "sha256": "c7db7ec6e5079cc246388436e5e88e70f403afbe8653f4a24216a5119402287d",
+      "claimed": "c7db7ec6e5079cc246388436e5e88e70f403afbe8653f4a24216a5119402287d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.hmc",
+      "bytes": 35729651,
+      "sha256": "c7db7ec6e5079cc246388436e5e88e70f403afbe8653f4a24216a5119402287d",
+      "claimed": "c7db7ec6e5079cc246388436e5e88e70f403afbe8653f4a24216a5119402287d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\verification.json",
+      "bytes": 60296,
+      "sha256": "f80ddc32ba64fa8238067aafabccdb50ea703c8c0fc3b0458ac135a25a9eb4e1",
+      "claimed": "f80ddc32ba64fa8238067aafabccdb50ea703c8c0fc3b0458ac135a25a9eb4e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\canonical-verify.log",
+      "bytes": 11399,
+      "sha256": "ecee67b6f7b51633b0ebb7ba47e91e9b918c5bf87421f4d0bf9e9e69d33d7b57",
+      "claimed": "ecee67b6f7b51633b0ebb7ba47e91e9b918c5bf87421f4d0bf9e9e69d33d7b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\semantic-parity.json",
+      "bytes": 300750,
+      "sha256": "fdca51a300d4e22aadad24aff368f1ed92f203614a65088d3f6f7fa97f505e1d",
+      "claimed": "fdca51a300d4e22aadad24aff368f1ed92f203614a65088d3f6f7fa97f505e1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\source-register.json",
+      "bytes": 17587,
+      "sha256": "9084e9baabd6bbf71d14b323c6c8019c990dcac6db917f3625c8e370d8eeb00a",
+      "claimed": "9084e9baabd6bbf71d14b323c6c8019c990dcac6db917f3625c8e370d8eeb00a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 4559,
+      "sha256": "f6913a652bd542569fe6655ec7d433575768990bac7b03fccf04d8b0e7235d89",
+      "claimed": "f6913a652bd542569fe6655ec7d433575768990bac7b03fccf04d8b0e7235d89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\native-model-validation.json",
+      "bytes": 4255,
+      "sha256": "e0cc7f0fee2007bb20b32a58df1443b4e077de29eb2313978e27d2f1f67916cb",
+      "claimed": "e0cc7f0fee2007bb20b32a58df1443b4e077de29eb2313978e27d2f1f67916cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\hmc-member-sha256.json",
+      "bytes": 11816,
+      "sha256": "d6e63a3bedd504b5d3adf5140568434682e1e7b6a7b6a665d76fce6346224948",
+      "claimed": "d6e63a3bedd504b5d3adf5140568434682e1e7b6a7b6a665d76fce6346224948"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\skl2-cavity-children.json",
+      "bytes": 7178,
+      "sha256": "eaf41c56efec5bfbf0695f48d37a6799fb6cde8cff8f61022e1c92cfaf71c980",
+      "claimed": "eaf41c56efec5bfbf0695f48d37a6799fb6cde8cff8f61022e1c92cfaf71c980"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\repack.vibe",
+      "bytes": 6598,
+      "sha256": "2e7b1a8cabf8b5f92d331e89f3b6afea7f4e16251b8f19c3e3fea1ec1a02b480",
+      "claimed": "2e7b1a8cabf8b5f92d331e89f3b6afea7f4e16251b8f19c3e3fea1ec1a02b480"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\source.vibe",
+      "bytes": 2059938,
+      "sha256": "55be84f84652075b179826db759333034f01265725231e18800c868f0bbb648f",
+      "claimed": "55be84f84652075b179826db759333034f01265725231e18800c868f0bbb648f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\element.n3",
+      "bytes": 25906,
+      "sha256": "0c9c6b0a4f0047ab923c0e526af274d79d412a01737612310d3b8cf064664a84",
+      "claimed": "0c9c6b0a4f0047ab923c0e526af274d79d412a01737612310d3b8cf064664a84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\element.q42",
+      "bytes": 15133,
+      "sha256": "f678d4a230aef7d974a0baf6a5c4960fd45e000a20d1703e2c7f33d65570b3eb",
+      "claimed": "f678d4a230aef7d974a0baf6a5c4960fd45e000a20d1703e2c7f33d65570b3eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.q42",
+      "bytes": 15133,
+      "sha256": "e196c5913e4296998ace21c448cf354d90a485a24b3842d55175e3aae389b2ba",
+      "claimed": "e196c5913e4296998ace21c448cf354d90a485a24b3842d55175e3aae389b2ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1424,
+      "sha256": "babd63a32680eb3e9acdd0ae62a134d178d0e6ae06354f3e6f85509713114cf9",
+      "claimed": "babd63a32680eb3e9acdd0ae62a134d178d0e6ae06354f3e6f85509713114cf9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\element.shex",
+      "bytes": 486,
+      "sha256": "2a8416b89b1b41560b6704a1ef3fba7623420a7e0590d39a41f353b9d82ed457",
+      "claimed": "2a8416b89b1b41560b6704a1ef3fba7623420a7e0590d39a41f353b9d82ed457"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 513,
+      "sha256": "415554ce93200b10df6e7da3b7a90260b5c880c1fc9096bd65775a232ceb67f8",
+      "claimed": "415554ce93200b10df6e7da3b7a90260b5c880c1fc9096bd65775a232ceb67f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 629,
+      "sha256": "a8adbfc2c5aec473d3263c00e3193e54b1ecf83db0c2811a11b4ff49eced3a6f",
+      "claimed": "a8adbfc2c5aec473d3263c00e3193e54b1ecf83db0c2811a11b4ff49eced3a6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 5960,
+      "sha256": "f191323b8a92c591d8f5920885ac4ea3daf8a290b69dde5d70d406cbe353fa14",
+      "claimed": "f191323b8a92c591d8f5920885ac4ea3daf8a290b69dde5d70d406cbe353fa14"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\species.md",
+      "bytes": 3203,
+      "sha256": "11c57db0a186dc8dcca8a6cb58167b2c978b5c818dfa4a3a4ed6e66b0b4769d9",
+      "claimed": "11c57db0a186dc8dcca8a6cb58167b2c978b5c818dfa4a3a4ed6e66b0b4769d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 397695,
+      "sha256": "3ae08ccd4ff16dd28306a75496a98f6c60b3b22065d93f3d42a39694fbab60b3",
+      "claimed": "3ae08ccd4ff16dd28306a75496a98f6c60b3b22065d93f3d42a39694fbab60b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 402976,
+      "sha256": "c8169e61a4c3010a82d09459e12db41df4d2b6b1b8a6b1d0e415fe94af519005",
+      "claimed": "c8169e61a4c3010a82d09459e12db41df4d2b6b1b8a6b1d0e415fe94af519005"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 408529,
+      "sha256": "923c1d4cfd92dc99063e134020dc091afb1e892ba1dd703cd16e1568bfeb2141",
+      "claimed": "923c1d4cfd92dc99063e134020dc091afb1e892ba1dd703cd16e1568bfeb2141"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\produce.log",
+      "bytes": 349,
+      "sha256": "825c6b840b6365021073f4587cdd0ec21ecdc9ccdea45653ad39b8392ec54af7",
+      "claimed": "825c6b840b6365021073f4587cdd0ec21ecdc9ccdea45653ad39b8392ec54af7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\source-leaf.hmc",
+      "bytes": 3207158,
+      "sha256": "f4355a81170d9e2219054c2f66b61b02912d954a49c75cc054409d3b1c74e029",
+      "claimed": "f4355a81170d9e2219054c2f66b61b02912d954a49c75cc054409d3b1c74e029"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\source.vibe",
+      "bytes": 916374,
+      "sha256": "2577b4c35d2560b4290ed1228c84692c29663761a2f3812c0506c1dd36b091e8",
+      "claimed": "2577b4c35d2560b4290ed1228c84692c29663761a2f3812c0506c1dd36b091e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\intraembryonic-coelomic-pericardial-cavity\\produce.log",
+      "bytes": 349,
+      "sha256": "bc7daa2f1f0737794869bbf044e885e4f6e53409c840644d42bff798b2d8e8ae",
+      "claimed": "bc7daa2f1f0737794869bbf044e885e4f6e53409c840644d42bff798b2d8e8ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\intraembryonic-coelomic-pericardial-cavity\\source-leaf.hmc",
+      "bytes": 1832970,
+      "sha256": "87d8c91ac46e24128315f595bc72f960b8113d8d7de4cfb0aa3fefe5ac2effe7",
+      "claimed": "87d8c91ac46e24128315f595bc72f960b8113d8d7de4cfb0aa3fefe5ac2effe7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\intraembryonic-coelomic-pericardial-cavity\\source.vibe",
+      "bytes": 906258,
+      "sha256": "7ee695b71cbbee818f3c8b9a1625ebcee416e9e7f290edd1ca3d37fbbab07ab6",
+      "claimed": "7ee695b71cbbee818f3c8b9a1625ebcee416e9e7f290edd1ca3d37fbbab07ab6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\primitive-looping-heart-tube-lumen\\produce.log",
+      "bytes": 349,
+      "sha256": "f10ddc46f8a3871cf639fb2a1f6c018d6b678c57ccf96207b6b31ac975fce473",
+      "claimed": "f10ddc46f8a3871cf639fb2a1f6c018d6b678c57ccf96207b6b31ac975fce473"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\primitive-looping-heart-tube-lumen\\source-leaf.hmc",
+      "bytes": 710633,
+      "sha256": "854782460733e165a6b353ad704c37d80c659cf7ef3639d7a5660f62d6688812",
+      "claimed": "854782460733e165a6b353ad704c37d80c659cf7ef3639d7a5660f62d6688812"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\primitive-looping-heart-tube-lumen\\source.vibe",
+      "bytes": 174804,
+      "sha256": "9a0d16095769467167abb199adbff7360cb29978b2559adfd888a249219625d0",
+      "claimed": "9a0d16095769467167abb199adbff7360cb29978b2559adfd888a249219625d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\primitive-looping-heart-tube-lumen\\export\\primitive-looping-heart-tube-lumen.10d",
+      "bytes": 314048,
+      "sha256": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793",
+      "claimed": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\primitive-looping-heart-tube-lumen\\export\\primitive-looping-heart-tube-lumen.sdfb",
+      "bytes": 201664,
+      "sha256": "8e06dab1ed4010f76abc9935386c0de6a012a1203048592705c3f6edab49a2e3",
+      "claimed": "8e06dab1ed4010f76abc9935386c0de6a012a1203048592705c3f6edab49a2e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\primitive-looping-heart-tube-lumen\\export\\sections\\axial-cardiac-jelly-myocardium.json",
+      "bytes": 1228,
+      "sha256": "15a14e4ce4cd9b00c6b98211b78bbfeff61dff1741fc157b6a02d9bc372513a9",
+      "claimed": "15a14e4ce4cd9b00c6b98211b78bbfeff61dff1741fc157b6a02d9bc372513a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\intraembryonic-coelomic-pericardial-cavity\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 673024,
+      "sha256": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd",
+      "claimed": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\intraembryonic-coelomic-pericardial-cavity\\export\\intraembryonic-coelomic-pericardial-cavity.sdfb",
+      "bytes": 230464,
+      "sha256": "6e276fe49bfd3e83bb97ff7f9da23507af90f178b3e26af6d4af64a99d9d028e",
+      "claimed": "6e276fe49bfd3e83bb97ff7f9da23507af90f178b3e26af6d4af64a99d9d028e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\intraembryonic-coelomic-pericardial-cavity\\export\\sections\\parasagittal-neurulation-pericardial-isolation.json",
+      "bytes": 1274,
+      "sha256": "f6b4b027112c7be2277c5313e6225bde1bf4f66e1be1a7fd5556ddfeb60fe2c3",
+      "claimed": "f6b4b027112c7be2277c5313e6225bde1bf4f66e1be1a7fd5556ddfeb60fe2c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8",
+      "claimed": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\Closing-neural-tube-neurocoel-lumen.sdfb",
+      "bytes": 339904,
+      "sha256": "52978344b2f07bfb38eb2c780b624c517129675fc190d5d8211787a73d564678",
+      "claimed": "52978344b2f07bfb38eb2c780b624c517129675fc190d5d8211787a73d564678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 790656,
+      "sha256": "e54a0096acd40ca4eb685efba1f6f27a7b2daec24168fe6a776221a13b9dc046",
+      "claimed": "e54a0096acd40ca4eb685efba1f6f27a7b2daec24168fe6a776221a13b9dc046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.sdfb",
+      "bytes": 339904,
+      "sha256": "52978344b2f07bfb38eb2c780b624c517129675fc190d5d8211787a73d564678",
+      "claimed": "52978344b2f07bfb38eb2c780b624c517129675fc190d5d8211787a73d564678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\diagnostics\\axial-full-wall-cardiac-context.json",
+      "bytes": 1272,
+      "sha256": "a3ad12c1197d474044be28e998971949c7f248433bf112e20918a34ae2b4eb0e",
+      "claimed": "a3ad12c1197d474044be28e998971949c7f248433bf112e20918a34ae2b4eb0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1269,
+      "sha256": "8b4d53c0418c0ef7f3cff6edefff637ac94c3e5786eea6921c59c1275c009c9b",
+      "claimed": "8b4d53c0418c0ef7f3cff6edefff637ac94c3e5786eea6921c59c1275c009c9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a",
+      "claimed": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\produce.log",
+      "bytes": 341,
+      "sha256": "011685baf9c5cc8c2fe6f62264d676446e42bc885922a02e252920596063e23a",
+      "claimed": "011685baf9c5cc8c2fe6f62264d676446e42bc885922a02e252920596063e23a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\source-leaf.hmc",
+      "bytes": 4562397,
+      "sha256": "51ab7f81ad9c673b2d326ce90d2f110e3a082e640f180fd0ee586c9eb22c6f03",
+      "claimed": "51ab7f81ad9c673b2d326ce90d2f110e3a082e640f180fd0ee586c9eb22c6f03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\source.vibe",
+      "bytes": 665220,
+      "sha256": "5a444bb302b36fed8f24772459768ba28e2b732a5130be2ce4e1a34d1dc26773",
+      "claimed": "5a444bb302b36fed8f24772459768ba28e2b732a5130be2ce4e1a34d1dc26773"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.10d",
+      "bytes": 921664,
+      "sha256": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18",
+      "claimed": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.png",
+      "bytes": 20526,
+      "sha256": "5fb1900ef0e2938b82201fc58efb9fbfa87ed816bf552ac4ef6279164d1d18f7",
+      "claimed": "5fb1900ef0e2938b82201fc58efb9fbfa87ed816bf552ac4ef6279164d1d18f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\export\\dissection\\native-neurocoel-and-cardiac-loop.10d",
+      "bytes": 973952,
+      "sha256": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb",
+      "claimed": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\export\\dissection\\native-neurocoel-and-cardiac-loop.png",
+      "bytes": 32798,
+      "sha256": "91d08bd8d565cb6dbf62e88f86aa7ccc11f736a898f06e4e105c2f2e7536b810",
+      "claimed": "91d08bd8d565cb6dbf62e88f86aa7ccc11f736a898f06e4e105c2f2e7536b810"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\export\\dissection\\trilaminar-disc-exploded.10d",
+      "bytes": 1896832,
+      "sha256": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc",
+      "claimed": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-source\\export\\dissection\\trilaminar-disc-exploded.png",
+      "bytes": 16122,
+      "sha256": "80181d5203f038245f3eecca8eb922b27d0cf7bf058add98d2ecda7ea452d016",
+      "claimed": "80181d5203f038245f3eecca8eb922b27d0cf7bf058add98d2ecda7ea452d016"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\looping-heart-myocardium-jelly-and-lumen\\front-view-assumed.png",
+      "bytes": 232794,
+      "sha256": "67ead8af19969621af28627fb144a10bdbc6c9b943574e3d88272b66cc38a766",
+      "claimed": "67ead8af19969621af28627fb144a10bdbc6c9b943574e3d88272b66cc38a766"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\looping-heart-myocardium-jelly-and-lumen\\index.html",
+      "bytes": 797272,
+      "sha256": "d4f2b9c5cd69c6b74b5a17b4bb930f237aa0dd9bad77ba473e8db234c465df1a",
+      "claimed": "d4f2b9c5cd69c6b74b5a17b4bb930f237aa0dd9bad77ba473e8db234c465df1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\looping-heart-myocardium-jelly-and-lumen\\review-receipt.json",
+      "bytes": 3768,
+      "sha256": "9e8065cf49b5f2d78efdf08a6095f7feead3c34b8c3134a9278b203026c30703",
+      "claimed": "9e8065cf49b5f2d78efdf08a6095f7feead3c34b8c3134a9278b203026c30703"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\looping-heart-myocardium-jelly-and-lumen\\side-view-assumed.png",
+      "bytes": 127187,
+      "sha256": "91969e9cc89f04e28964dae089cfc613adceaceb2e0a147efbcb08e967cd30ba",
+      "claimed": "91969e9cc89f04e28964dae089cfc613adceaceb2e0a147efbcb08e967cd30ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\looping-heart-myocardium-jelly-and-lumen\\three-quarter-view-assumed.png",
+      "bytes": 220984,
+      "sha256": "37d92f9d050c4f8cfe9cd58e48ce48ee0a25d85cea35802317a9770391e76431",
+      "claimed": "37d92f9d050c4f8cfe9cd58e48ce48ee0a25d85cea35802317a9770391e76431"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\native-neurocoel-and-cardiac-loop\\front-view-assumed.png",
+      "bytes": 189669,
+      "sha256": "171339aee4abe99eab0c349b8b29ab9c8e27f87d14acb7ce9bd452e0ede2340e",
+      "claimed": "171339aee4abe99eab0c349b8b29ab9c8e27f87d14acb7ce9bd452e0ede2340e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\native-neurocoel-and-cardiac-loop\\index.html",
+      "bytes": 777177,
+      "sha256": "76d01bc0641242513e85a600c35ebd165bf65ce79949dd2c1e5c297622c9ff5b",
+      "claimed": "76d01bc0641242513e85a600c35ebd165bf65ce79949dd2c1e5c297622c9ff5b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\native-neurocoel-and-cardiac-loop\\review-receipt.json",
+      "bytes": 3758,
+      "sha256": "469678aaf304b28ae6176a944789f53acae60e536062d4dc32b5de2763824a5d",
+      "claimed": "469678aaf304b28ae6176a944789f53acae60e536062d4dc32b5de2763824a5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\native-neurocoel-and-cardiac-loop\\side-view-assumed.png",
+      "bytes": 176430,
+      "sha256": "717aadf6274a744f6aeca246902b431e350b457cd36f30d9a8b21c4df0e3184e",
+      "claimed": "717aadf6274a744f6aeca246902b431e350b457cd36f30d9a8b21c4df0e3184e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\native-neurocoel-and-cardiac-loop\\three-quarter-view-assumed.png",
+      "bytes": 199819,
+      "sha256": "e7ec7c0b40e5a81b53dd970f29477573789774de2611fb7605640e4ccaaa6b9a",
+      "claimed": "e7ec7c0b40e5a81b53dd970f29477573789774de2611fb7605640e4ccaaa6b9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\trilaminar-disc-exploded\\front-view-assumed.png",
+      "bytes": 133687,
+      "sha256": "bcc1d04c4c6163f0463ab1aebf23d9f2332ed7bbc1aa38c1c14330bca0039728",
+      "claimed": "bcc1d04c4c6163f0463ab1aebf23d9f2332ed7bbc1aa38c1c14330bca0039728"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\trilaminar-disc-exploded\\index.html",
+      "bytes": 528548,
+      "sha256": "296d1c9125e188f24ec82d54af7bcdf9da5772f4234795fae7464242982b0f79",
+      "claimed": "296d1c9125e188f24ec82d54af7bcdf9da5772f4234795fae7464242982b0f79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\trilaminar-disc-exploded\\review-receipt.json",
+      "bytes": 3620,
+      "sha256": "d6abc9adf161ae998f3707bb8efe3ea5ce51e05f686cbb5e2ddcbf426fc4796b",
+      "claimed": "d6abc9adf161ae998f3707bb8efe3ea5ce51e05f686cbb5e2ddcbf426fc4796b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\trilaminar-disc-exploded\\side-view-assumed.png",
+      "bytes": 90653,
+      "sha256": "2ea17ed78f4f41b0683e39d6b9dddbcdb4467b02eb8c8278701a0604f1233fdb",
+      "claimed": "2ea17ed78f4f41b0683e39d6b9dddbcdb4467b02eb8c8278701a0604f1233fdb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\dissection-preview\\trilaminar-disc-exploded\\three-quarter-view-assumed.png",
+      "bytes": 155229,
+      "sha256": "82038b57088418005c52c91363788e8db40c52ae9afd6efc9e52481bdef5f8d2",
+      "claimed": "82038b57088418005c52c91363788e8db40c52ae9afd6efc9e52481bdef5f8d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\produce.log",
+      "bytes": 350,
+      "sha256": "d873eeb5f3dde1e35a50cb1cb3a200c3782b29bff2e838dc150233265c9b48d6",
+      "claimed": "d873eeb5f3dde1e35a50cb1cb3a200c3782b29bff2e838dc150233265c9b48d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\source-leaf.hmc",
+      "bytes": 4930877,
+      "sha256": "75923300d5ead8d4a841f7c59ff8763654df0c5c4b938682d29e3490b37d4642",
+      "claimed": "75923300d5ead8d4a841f7c59ff8763654df0c5c4b938682d29e3490b37d4642"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\source.vibe",
+      "bytes": 2059938,
+      "sha256": "55be84f84652075b179826db759333034f01265725231e18800c868f0bbb648f",
+      "claimed": "55be84f84652075b179826db759333034f01265725231e18800c868f0bbb648f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 1119872,
+      "sha256": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6",
+      "claimed": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 112000,
+      "sha256": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064",
+      "claimed": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d",
+      "claimed": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10",
+      "claimed": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617",
+      "claimed": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33",
+      "claimed": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463",
+      "claimed": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13",
+      "claimed": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b",
+      "claimed": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2",
+      "claimed": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5",
+      "claimed": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93",
+      "claimed": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d",
+      "claimed": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\geometry-probe\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e",
+      "claimed": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs07-trilaminar-gastrulation-disc\\front-view-assumed.png",
+      "bytes": 251735,
+      "sha256": "9c2c5197e1b96191a738782eb543f245123937002bc8e425328cd0872fa5ddd5",
+      "claimed": "9c2c5197e1b96191a738782eb543f245123937002bc8e425328cd0872fa5ddd5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs07-trilaminar-gastrulation-disc\\index.html",
+      "bytes": 788935,
+      "sha256": "b4e3e46a13075e2e956adfc6eadcfb85eaa6836ab2259a01ef853578040dbd20",
+      "claimed": "b4e3e46a13075e2e956adfc6eadcfb85eaa6836ab2259a01ef853578040dbd20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs07-trilaminar-gastrulation-disc\\review-receipt.json",
+      "bytes": 3641,
+      "sha256": "795799d53f1423528427470efc692185e3d2bbc19b922c73b7ae4461552e442b",
+      "claimed": "795799d53f1423528427470efc692185e3d2bbc19b922c73b7ae4461552e442b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs07-trilaminar-gastrulation-disc\\side-view-assumed.png",
+      "bytes": 96286,
+      "sha256": "273fe49a15b677bcd4ab04e22659d476cf0f91178d9a8bebb0a864819b812f65",
+      "claimed": "273fe49a15b677bcd4ab04e22659d476cf0f91178d9a8bebb0a864819b812f65"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs07-trilaminar-gastrulation-disc\\three-quarter-view-assumed.png",
+      "bytes": 226812,
+      "sha256": "2b51dbc0f8e8328aaaa21109cad9027dd6ffff2508326ff491ecbe3a82ff3d99",
+      "claimed": "2b51dbc0f8e8328aaaa21109cad9027dd6ffff2508326ff491ecbe3a82ff3d99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs08-neural-plate-disc\\front-view-assumed.png",
+      "bytes": 250095,
+      "sha256": "6eecdfc8a88fb932d0d0533f7a853b122b95572086c01021648d5bae41d8255d",
+      "claimed": "6eecdfc8a88fb932d0d0533f7a853b122b95572086c01021648d5bae41d8255d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs08-neural-plate-disc\\index.html",
+      "bytes": 785438,
+      "sha256": "d275a3e46f78913af8dd9d2ce3c0c0b0a5cbd45bafa3ec7f8f121021b5a7e256",
+      "claimed": "d275a3e46f78913af8dd9d2ce3c0c0b0a5cbd45bafa3ec7f8f121021b5a7e256"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs08-neural-plate-disc\\review-receipt.json",
+      "bytes": 3647,
+      "sha256": "c28e58c08bb23d66b9279ecb49d4c3f68a4b6c078a175e371569e93354b28bdd",
+      "claimed": "c28e58c08bb23d66b9279ecb49d4c3f68a4b6c078a175e371569e93354b28bdd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs08-neural-plate-disc\\side-view-assumed.png",
+      "bytes": 98480,
+      "sha256": "0926a4403984735b98459e15bdc8d52c64b3b051b65a01a2467fb4e54a7ef9a3",
+      "claimed": "0926a4403984735b98459e15bdc8d52c64b3b051b65a01a2467fb4e54a7ef9a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs08-neural-plate-disc\\three-quarter-view-assumed.png",
+      "bytes": 223615,
+      "sha256": "7cc2af8e99e699c40fc31d2e68b4d168371debb8deaf5fff321307457325347c",
+      "claimed": "7cc2af8e99e699c40fc31d2e68b4d168371debb8deaf5fff321307457325347c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs09-head-fold-and-first-somites\\front-view-assumed.png",
+      "bytes": 293155,
+      "sha256": "e3984c5ab637dfa53f6746b4cab23f772a2d44eb0b55e3fc728185cf42fd627f",
+      "claimed": "e3984c5ab637dfa53f6746b4cab23f772a2d44eb0b55e3fc728185cf42fd627f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs09-head-fold-and-first-somites\\index.html",
+      "bytes": 1025139,
+      "sha256": "0deb84a276e2d4a5d0f2b57089c82893803827044fac872dfe70dc89859e7665",
+      "claimed": "0deb84a276e2d4a5d0f2b57089c82893803827044fac872dfe70dc89859e7665"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs09-head-fold-and-first-somites\\review-receipt.json",
+      "bytes": 3649,
+      "sha256": "28244c72c36d79d5aee7d7cd7d9c4b83a87d57b96ede269c537f1afb551a7a28",
+      "claimed": "28244c72c36d79d5aee7d7cd7d9c4b83a87d57b96ede269c537f1afb551a7a28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs09-head-fold-and-first-somites\\side-view-assumed.png",
+      "bytes": 147634,
+      "sha256": "7a991ec465b2e572d766358a8fed34a3f4522277c5fe07ce3c3d72e08ef631fb",
+      "claimed": "7a991ec465b2e572d766358a8fed34a3f4522277c5fe07ce3c3d72e08ef631fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs09-head-fold-and-first-somites\\three-quarter-view-assumed.png",
+      "bytes": 311150,
+      "sha256": "fdde617b6dec877549b9c273e2d27741b9c4964c967aa2c9753a72b0d5d64d2f",
+      "claimed": "fdde617b6dec877549b9c273e2d27741b9c4964c967aa2c9753a72b0d5d64d2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs10-folded-embryo-open-neuropores\\front-view-assumed.png",
+      "bytes": 305115,
+      "sha256": "9d458fc4ed151c35a9979a4f73b02eed07543f4560c9784a3305cd77bfbc9571",
+      "claimed": "9d458fc4ed151c35a9979a4f73b02eed07543f4560c9784a3305cd77bfbc9571"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs10-folded-embryo-open-neuropores\\index.html",
+      "bytes": 1171061,
+      "sha256": "e35fba115f64b0e1ac37414f479202eb732d82a17f76dfd4d882f96fd44b34e6",
+      "claimed": "e35fba115f64b0e1ac37414f479202eb732d82a17f76dfd4d882f96fd44b34e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs10-folded-embryo-open-neuropores\\review-receipt.json",
+      "bytes": 3806,
+      "sha256": "a13c84eaf9bf6f69a641bb3ab522a7dd70fe2a6d98998c13c0368093aa323a2d",
+      "claimed": "a13c84eaf9bf6f69a641bb3ab522a7dd70fe2a6d98998c13c0368093aa323a2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs10-folded-embryo-open-neuropores\\side-view-assumed.png",
+      "bytes": 257838,
+      "sha256": "1d6c2a9d1d6cdde8e7eb270862607a2669c37491dcaf88ad5d7b7ee5b3a40ca3",
+      "claimed": "1d6c2a9d1d6cdde8e7eb270862607a2669c37491dcaf88ad5d7b7ee5b3a40ca3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs10-folded-embryo-open-neuropores\\three-quarter-view-assumed.png",
+      "bytes": 298309,
+      "sha256": "c932e514e97d5fb24dd7d1719835f2a2b1b166c16f74c44f2b77bdb9760da6a1",
+      "claimed": "c932e514e97d5fb24dd7d1719835f2a2b1b166c16f74c44f2b77bdb9760da6a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs11-folded-embryo-rostral-closure\\front-view-assumed.png",
+      "bytes": 361229,
+      "sha256": "628ff31d34bf089946f532eda37b5277a09758fd87b1c98e18d8a70de25b34b5",
+      "claimed": "628ff31d34bf089946f532eda37b5277a09758fd87b1c98e18d8a70de25b34b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs11-folded-embryo-rostral-closure\\index.html",
+      "bytes": 1420748,
+      "sha256": "d28e0cdaae9b1998b1d4a231998d52579a30e23a020e6f764d289d6c2f565834",
+      "claimed": "d28e0cdaae9b1998b1d4a231998d52579a30e23a020e6f764d289d6c2f565834"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs11-folded-embryo-rostral-closure\\review-receipt.json",
+      "bytes": 3804,
+      "sha256": "456708f4bc48b67ccb6e8ca19bf46cfadd9e814ec5ede73898f7225c7ee258e0",
+      "claimed": "456708f4bc48b67ccb6e8ca19bf46cfadd9e814ec5ede73898f7225c7ee258e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs11-folded-embryo-rostral-closure\\side-view-assumed.png",
+      "bytes": 335648,
+      "sha256": "2d7bed904a06129075dc30e1982e0a8737c7f49e7dd591bfba9b248eeb49b768",
+      "claimed": "2d7bed904a06129075dc30e1982e0a8737c7f49e7dd591bfba9b248eeb49b768"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs11-folded-embryo-rostral-closure\\three-quarter-view-assumed.png",
+      "bytes": 351649,
+      "sha256": "0f3cd18d1617226fe938ccb28368074d2b25fdf156c3c46ffe020dc7f7c0c2f9",
+      "claimed": "0f3cd18d1617226fe938ccb28368074d2b25fdf156c3c46ffe020dc7f7c0c2f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs12-folded-embryo-caudal-closure\\front-view-assumed.png",
+      "bytes": 383590,
+      "sha256": "98bd9c9e75a1f849aa38a2bef3719163f9d4ddf89ee4a1e1e2bc1a2964367222",
+      "claimed": "98bd9c9e75a1f849aa38a2bef3719163f9d4ddf89ee4a1e1e2bc1a2964367222"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs12-folded-embryo-caudal-closure\\index.html",
+      "bytes": 1556952,
+      "sha256": "5807f4692fc0510e4dc6eafec456fb66b8f862f23718a447728fcc14622036e8",
+      "claimed": "5807f4692fc0510e4dc6eafec456fb66b8f862f23718a447728fcc14622036e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs12-folded-embryo-caudal-closure\\review-receipt.json",
+      "bytes": 3807,
+      "sha256": "1e06336a8d82863b33f9431fe21285845f972930d3ee2c102c68146a440dbec5",
+      "claimed": "1e06336a8d82863b33f9431fe21285845f972930d3ee2c102c68146a440dbec5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs12-folded-embryo-caudal-closure\\side-view-assumed.png",
+      "bytes": 378361,
+      "sha256": "01e934901c18aad2a362488383b6b0bfbb25914a098003063cee56098714db84",
+      "claimed": "01e934901c18aad2a362488383b6b0bfbb25914a098003063cee56098714db84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs12-folded-embryo-caudal-closure\\three-quarter-view-assumed.png",
+      "bytes": 388727,
+      "sha256": "977cc757f05b6af4b43d2ec93cc2f7e196400cf3ead2e89cded61ac911a06dce",
+      "claimed": "977cc757f05b6af4b43d2ec93cc2f7e196400cf3ead2e89cded61ac911a06dce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs13-folded-embryo-closed-neurocoel\\front-view-assumed.png",
+      "bytes": 397695,
+      "sha256": "3ae08ccd4ff16dd28306a75496a98f6c60b3b22065d93f3d42a39694fbab60b3",
+      "claimed": "3ae08ccd4ff16dd28306a75496a98f6c60b3b22065d93f3d42a39694fbab60b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs13-folded-embryo-closed-neurocoel\\index.html",
+      "bytes": 1634904,
+      "sha256": "32b45b1869d67416a894309f3c4eb486ba38fe1eedb4aafd75625390eeda9da2",
+      "claimed": "32b45b1869d67416a894309f3c4eb486ba38fe1eedb4aafd75625390eeda9da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs13-folded-embryo-closed-neurocoel\\review-receipt.json",
+      "bytes": 3779,
+      "sha256": "e416372ade8fb4326ae574921f5b32ce8871c42c729e4440e4f39ef1d902e0d2",
+      "claimed": "e416372ade8fb4326ae574921f5b32ce8871c42c729e4440e4f39ef1d902e0d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs13-folded-embryo-closed-neurocoel\\side-view-assumed.png",
+      "bytes": 402976,
+      "sha256": "c8169e61a4c3010a82d09459e12db41df4d2b6b1b8a6b1d0e415fe94af519005",
+      "claimed": "c8169e61a4c3010a82d09459e12db41df4d2b6b1b8a6b1d0e415fe94af519005"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\stage-preview\\cs13-folded-embryo-closed-neurocoel\\three-quarter-view-assumed.png",
+      "bytes": 408529,
+      "sha256": "923c1d4cfd92dc99063e134020dc091afb1e892ba1dd703cd16e1568bfeb2141",
+      "claimed": "923c1d4cfd92dc99063e134020dc091afb1e892ba1dd703cd16e1568bfeb2141"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\neuropore-source\\produce.log",
+      "bytes": 327,
+      "sha256": "5412a7e709a5946348f051b79701a266ead191613b08e1bab560d5fef6cfd826",
+      "claimed": "5412a7e709a5946348f051b79701a266ead191613b08e1bab560d5fef6cfd826"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\neuropore-source\\source-leaf.hmc",
+      "bytes": 527174,
+      "sha256": "4be61c8f24369b163699988778b0d281330fc8b7fc224998b7218681a54f1292",
+      "claimed": "4be61c8f24369b163699988778b0d281330fc8b7fc224998b7218681a54f1292"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\neuropore-source\\source.vibe",
+      "bytes": 355603,
+      "sha256": "e9ed75dc0e2edaab8d415b282f52b29c1f7ae34ca231a056eecd5f4e4fb085e6",
+      "claimed": "e9ed75dc0e2edaab8d415b282f52b29c1f7ae34ca231a056eecd5f4e4fb085e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\neuropore-source\\export\\anatomy-witness\\cs10-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e",
+      "claimed": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\neuropore-source\\export\\anatomy-witness\\cs11-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5",
+      "claimed": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\neuropore-source\\export\\anatomy-witness\\cs12-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1",
+      "claimed": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\diagnostic-source\\produce.log",
+      "bytes": 343,
+      "sha256": "1206d5385d2949c6646b9f8c618b32875d48a34400515e292f6300d96c800e8f",
+      "claimed": "1206d5385d2949c6646b9f8c618b32875d48a34400515e292f6300d96c800e8f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\diagnostic-source\\source-leaf.hmc",
+      "bytes": 2054593,
+      "sha256": "4c40928809df99111ea729b4964fefedc945562b757e55aca62c7a1f0072bc72",
+      "claimed": "4c40928809df99111ea729b4964fefedc945562b757e55aca62c7a1f0072bc72"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\diagnostic-source\\source.vibe",
+      "bytes": 906527,
+      "sha256": "425a922e2490014df0b37eba2d58fb0edff94476195ed319ec54d74582d01fec",
+      "claimed": "425a922e2490014df0b37eba2d58fb0edff94476195ed319ec54d74582d01fec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\diagnostic-source\\export\\diagnostics\\axial-full-wall-cardiac-context.json",
+      "bytes": 1273,
+      "sha256": "a415ddde6aa73f02bb7b5acc02d615774aaef9153c32be827642d88c5d7b8377",
+      "claimed": "a415ddde6aa73f02bb7b5acc02d615774aaef9153c32be827642d88c5d7b8377"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\diagnostic-source\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1270,
+      "sha256": "d747ead9d361f301a6967e00301b175ee6602b49f8978294ba129403826253bb",
+      "claimed": "d747ead9d361f301a6967e00301b175ee6602b49f8978294ba129403826253bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\diagnostic-source\\export\\diagnostics\\unassigned-mixed-compartment-source.10d",
+      "bytes": 782528,
+      "sha256": "60776958312ec12e590570497af8dbe47134ef86e9e001bb2fa04cfdbb7e8ea6",
+      "claimed": "60776958312ec12e590570497af8dbe47134ef86e9e001bb2fa04cfdbb7e8ea6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\diagnostic-source\\export\\diagnostics\\unassigned-mixed-compartment-source.sdfb",
+      "bytes": 339904,
+      "sha256": "03ed2ba5ce03555963b8f12e121ff2c85523fd0f555f46a554fb45586091b774",
+      "claimed": "03ed2ba5ce03555963b8f12e121ff2c85523fd0f555f46a554fb45586091b774"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\sections\\axial-cardiac-jelly-myocardium.json",
+      "bytes": 1228,
+      "sha256": "15a14e4ce4cd9b00c6b98211b78bbfeff61dff1741fc157b6a02d9bc372513a9",
+      "claimed": "15a14e4ce4cd9b00c6b98211b78bbfeff61dff1741fc157b6a02d9bc372513a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a",
+      "claimed": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\sections\\parasagittal-neurulation-pericardial-isolation.json",
+      "bytes": 1274,
+      "sha256": "f6b4b027112c7be2277c5313e6225bde1bf4f66e1be1a7fd5556ddfeb60fe2c3",
+      "claimed": "f6b4b027112c7be2277c5313e6225bde1bf4f66e1be1a7fd5556ddfeb60fe2c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\diagnostics\\axial-full-wall-cardiac-context.json",
+      "bytes": 1273,
+      "sha256": "a415ddde6aa73f02bb7b5acc02d615774aaef9153c32be827642d88c5d7b8377",
+      "claimed": "a415ddde6aa73f02bb7b5acc02d615774aaef9153c32be827642d88c5d7b8377"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1270,
+      "sha256": "d747ead9d361f301a6967e00301b175ee6602b49f8978294ba129403826253bb",
+      "claimed": "d747ead9d361f301a6967e00301b175ee6602b49f8978294ba129403826253bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\diagnostics\\unassigned-mixed-compartment-source.10d",
+      "bytes": 782528,
+      "sha256": "60776958312ec12e590570497af8dbe47134ef86e9e001bb2fa04cfdbb7e8ea6",
+      "claimed": "60776958312ec12e590570497af8dbe47134ef86e9e001bb2fa04cfdbb7e8ea6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\diagnostics\\unassigned-mixed-compartment-source.sdfb",
+      "bytes": 339904,
+      "sha256": "03ed2ba5ce03555963b8f12e121ff2c85523fd0f555f46a554fb45586091b774",
+      "claimed": "03ed2ba5ce03555963b8f12e121ff2c85523fd0f555f46a554fb45586091b774"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.10d",
+      "bytes": 921664,
+      "sha256": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18",
+      "claimed": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.png",
+      "bytes": 20526,
+      "sha256": "5fb1900ef0e2938b82201fc58efb9fbfa87ed816bf552ac4ef6279164d1d18f7",
+      "claimed": "5fb1900ef0e2938b82201fc58efb9fbfa87ed816bf552ac4ef6279164d1d18f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\dissection\\native-neurocoel-and-cardiac-loop.10d",
+      "bytes": 973952,
+      "sha256": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb",
+      "claimed": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\dissection\\native-neurocoel-and-cardiac-loop.png",
+      "bytes": 32798,
+      "sha256": "91d08bd8d565cb6dbf62e88f86aa7ccc11f736a898f06e4e105c2f2e7536b810",
+      "claimed": "91d08bd8d565cb6dbf62e88f86aa7ccc11f736a898f06e4e105c2f2e7536b810"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\dissection\\trilaminar-disc-exploded.10d",
+      "bytes": 1896832,
+      "sha256": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc",
+      "claimed": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\dissection\\trilaminar-disc-exploded.png",
+      "bytes": 16122,
+      "sha256": "80181d5203f038245f3eecca8eb922b27d0cf7bf058add98d2ecda7ea452d016",
+      "claimed": "80181d5203f038245f3eecca8eb922b27d0cf7bf058add98d2ecda7ea452d016"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13",
+      "claimed": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b",
+      "claimed": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2",
+      "claimed": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5",
+      "claimed": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93",
+      "claimed": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d",
+      "claimed": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e",
+      "claimed": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 1119872,
+      "sha256": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6",
+      "claimed": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 112000,
+      "sha256": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064",
+      "claimed": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d",
+      "claimed": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\cs10-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e",
+      "claimed": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\cs11-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5",
+      "claimed": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\cs12-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1",
+      "claimed": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10",
+      "claimed": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617",
+      "claimed": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33",
+      "claimed": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463",
+      "claimed": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8",
+      "claimed": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\Closing-neural-tube-neurocoel-lumen.sdfb",
+      "bytes": 339904,
+      "sha256": "52978344b2f07bfb38eb2c780b624c517129675fc190d5d8211787a73d564678",
+      "claimed": "52978344b2f07bfb38eb2c780b624c517129675fc190d5d8211787a73d564678"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\primitive-looping-heart-tube-lumen.10d",
+      "bytes": 314048,
+      "sha256": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793",
+      "claimed": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\primitive-looping-heart-tube-lumen.sdfb",
+      "bytes": 201664,
+      "sha256": "8e06dab1ed4010f76abc9935386c0de6a012a1203048592705c3f6edab49a2e3",
+      "claimed": "8e06dab1ed4010f76abc9935386c0de6a012a1203048592705c3f6edab49a2e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 673024,
+      "sha256": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd",
+      "claimed": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\intraembryonic-coelomic-pericardial-cavity.sdfb",
+      "bytes": 230464,
+      "sha256": "6e276fe49bfd3e83bb97ff7f9da23507af90f178b3e26af6d4af64a99d9d028e",
+      "claimed": "6e276fe49bfd3e83bb97ff7f9da23507af90f178b3e26af6d4af64a99d9d028e"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-neuropore-a\\source-leaf.hmc",
+      "bytes": 527174,
+      "sha256": "4be61c8f24369b163699988778b0d281330fc8b7fc224998b7218681a54f1292"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-neutral-diagnostics\\source-leaf.hmc",
+      "bytes": 2054593,
+      "sha256": "4c40928809df99111ea729b4964fefedc945562b757e55aca62c7a1f0072bc72"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.hmc",
+      "bytes": 31655040,
+      "sha256": "3bf61bc0ff218de3d8fd462064717c1baa58ced536a30c25c29ffbd3cd54fc0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\dissection-source\\source-leaf.hmc",
+      "bytes": 4562397,
+      "sha256": "51ab7f81ad9c673b2d326ce90d2f110e3a082e640f180fd0ee586c9eb22c6f03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\source-leaf.hmc",
+      "bytes": 4930877,
+      "sha256": "75923300d5ead8d4a841f7c59ff8763654df0c5c4b938682d29e3490b37d4642"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\neuropore-source\\source-leaf.hmc",
+      "bytes": 527174,
+      "sha256": "4be61c8f24369b163699988778b0d281330fc8b7fc224998b7218681a54f1292"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.hmc",
+      "bytes": 31655040,
+      "sha256": "3bf61bc0ff218de3d8fd462064717c1baa58ced536a30c25c29ffbd3cd54fc0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\source-leaf.hmc",
+      "bytes": 3207158,
+      "sha256": "f4355a81170d9e2219054c2f66b61b02912d954a49c75cc054409d3b1c74e029"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\section-sources\\intraembryonic-coelomic-pericardial-cavity\\source-leaf.hmc",
+      "bytes": 1832970,
+      "sha256": "87d8c91ac46e24128315f595bc72f960b8113d8d7de4cfb0aa3fefe5ac2effe7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\section-sources\\primitive-looping-heart-tube-lumen\\source-leaf.hmc",
+      "bytes": 710633,
+      "sha256": "854782460733e165a6b353ad704c37d80c659cf7ef3639d7a5660f62d6688812"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\dissection\\source-leaf.hmc",
+      "bytes": 4562397,
+      "sha256": "51ab7f81ad9c673b2d326ce90d2f110e3a082e640f180fd0ee586c9eb22c6f03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\source-leaf.hmc",
+      "bytes": 4930877,
+      "sha256": "75923300d5ead8d4a841f7c59ff8763654df0c5c4b938682d29e3490b37d4642"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-0\\source-leaf.hmc",
+      "bytes": 3207158,
+      "sha256": "f4355a81170d9e2219054c2f66b61b02912d954a49c75cc054409d3b1c74e029"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-1\\source-leaf.hmc",
+      "bytes": 710633,
+      "sha256": "854782460733e165a6b353ad704c37d80c659cf7ef3639d7a5660f62d6688812"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-2\\source-leaf.hmc",
+      "bytes": 1832970,
+      "sha256": "87d8c91ac46e24128315f595bc72f960b8113d8d7de4cfb0aa3fefe5ac2effe7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-refined\\native-field-2\\source-leaf.hmc",
+      "bytes": 2054150,
+      "sha256": "d72a304bceb0367a11db3b86e307bc4e9acd617c1c149f06165fb8318d74e7e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\source-leaf.hmc",
+      "bytes": 4926779,
+      "sha256": "2ade36a05ce2dde515347b1bc8f86e605702244865d4dd9d8b7d14bf573137a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\native-field-0\\source-leaf.hmc",
+      "bytes": 3207159,
+      "sha256": "b3d5b062f4173fa8a0515393b16465d307ad9d7423a7dee6b35d22f883293cb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\native-field-2\\source-leaf.hmc",
+      "bytes": 1832958,
+      "sha256": "4b069f7a53e2bb35adc10e2a7e84068ee5ba9c4fcbee6f8942e4e45697a84148"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-c\\dissection\\source-leaf.hmc",
+      "bytes": 4550111,
+      "sha256": "6d2c2e1f867faa19d0f1e06412b55ad9a63a8bcc99b48d507fce8bb88f5d6120"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-b\\native-field-0\\source-leaf.hmc",
+      "bytes": 3059700,
+      "sha256": "3b2260fca1031b40cc785bb56e87f4a8c329c8aee2a04f3b2d44331b76eea96c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-0\\source-leaf.hmc",
+      "bytes": 3067890,
+      "sha256": "381f3bf0c46f25082c714b361c742615bdb9d45ac6c1ddcf81265b7cba7ad20b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-1\\source-leaf.hmc",
+      "bytes": 710629,
+      "sha256": "c89e5b4c093496abf5fbaa422b62689a8ccee89b551f61deb076d5ef7b53e8c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-2\\source-leaf.hmc",
+      "bytes": 1689615,
+      "sha256": "aa37c4c4d6a3cb43e19e5df994eb30b42ef1d4dc7f8beb496dc3fe94f68f9751"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\source-leaf.hmc",
+      "bytes": 3992890,
+      "sha256": "fd5d3a956fbb93ae3f6033c1e16410ba6e313745b404f863ba900c759ff58034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\source-leaf.hmc",
+      "bytes": 3992901,
+      "sha256": "4724a1887db3064483c91960fc6873db8b949c6098bef80b1e995050697f3ed2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 790656,
+      "sha256": "e54a0096acd40ca4eb685efba1f6f27a7b2daec24168fe6a776221a13b9dc046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 673024,
+      "sha256": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\primitive-looping-heart-tube-lumen.10d",
+      "bytes": 314048,
+      "sha256": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 790656,
+      "sha256": "e54a0096acd40ca4eb685efba1f6f27a7b2daec24168fe6a776221a13b9dc046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 673024,
+      "sha256": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\primitive-looping-heart-tube-lumen.10d",
+      "bytes": 314048,
+      "sha256": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 1119872,
+      "sha256": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 112000,
+      "sha256": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\cs10-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\cs11-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\cs12-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.10d",
+      "bytes": 921664,
+      "sha256": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\dissection\\native-neurocoel-and-cardiac-loop.10d",
+      "bytes": 973952,
+      "sha256": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\dissection\\trilaminar-disc-exploded.10d",
+      "bytes": 1896832,
+      "sha256": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\section-sources\\primitive-looping-heart-tube-lumen\\export\\primitive-looping-heart-tube-lumen.10d",
+      "bytes": 314048,
+      "sha256": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\section-sources\\intraembryonic-coelomic-pericardial-cavity\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 673024,
+      "sha256": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\neuropore-source\\export\\anatomy-witness\\cs10-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\neuropore-source\\export\\anatomy-witness\\cs11-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\neuropore-source\\export\\anatomy-witness\\cs12-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 1119872,
+      "sha256": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 112000,
+      "sha256": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\geometry-probe\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 1119872,
+      "sha256": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 112000,
+      "sha256": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\cs10-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\cs11-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\cs12-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.10d",
+      "bytes": 921664,
+      "sha256": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\dissection\\native-neurocoel-and-cardiac-loop.10d",
+      "bytes": 973952,
+      "sha256": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\dissection\\trilaminar-disc-exploded.10d",
+      "bytes": 1896832,
+      "sha256": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\dissection-source\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.10d",
+      "bytes": 921664,
+      "sha256": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\dissection-source\\export\\dissection\\native-neurocoel-and-cardiac-loop.10d",
+      "bytes": 973952,
+      "sha256": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\dissection-source\\export\\dissection\\trilaminar-disc-exploded.10d",
+      "bytes": 1896832,
+      "sha256": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-2\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 673024,
+      "sha256": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-1\\export\\primitive-looping-heart-tube-lumen.10d",
+      "bytes": 314048,
+      "sha256": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-0\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-0\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 790656,
+      "sha256": "e54a0096acd40ca4eb685efba1f6f27a7b2daec24168fe6a776221a13b9dc046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 1119872,
+      "sha256": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 112000,
+      "sha256": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\geometry-probe\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\dissection\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.10d",
+      "bytes": 921664,
+      "sha256": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\dissection\\export\\dissection\\native-neurocoel-and-cardiac-loop.10d",
+      "bytes": 973952,
+      "sha256": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\dissection\\export\\dissection\\trilaminar-disc-exploded.10d",
+      "bytes": 1896832,
+      "sha256": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-refined\\native-field-2\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 783616,
+      "sha256": "2c7af25d2f532db908b7566328376365a02b74b282b4e78706f8607373d67c15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-neutral-diagnostics\\export\\diagnostics\\unassigned-mixed-compartment-source.10d",
+      "bytes": 782528,
+      "sha256": "60776958312ec12e590570497af8dbe47134ef86e9e001bb2fa04cfdbb7e8ea6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-neuropore-a\\export\\anatomy-witness\\cs10-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-neuropore-a\\export\\anatomy-witness\\cs11-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-neuropore-a\\export\\anatomy-witness\\cs12-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\native-field-2\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 673024,
+      "sha256": "aba8ab3379b10e50ed4627a1ff0aa7a4c59ba2d613092d4f884220bd2e42d001"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\native-field-0\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "057f55444ac0e82fa133fef729c144720672294555d9ea3eebde5c31db197e62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\native-field-0\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 790656,
+      "sha256": "223ed6dcfab37afd8a458b90e353c5ad2770aa414ec6761d6defb73b1717e4b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 1119872,
+      "sha256": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 110592,
+      "sha256": "a987d415df61d3ae3a639bd008ce348c7d91579fad9acba7995e8146c1f60539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "a5499d4de718b1a1d93359705af76684ac0d73140ae7a97595e002458e2f8a57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "7812454e84662de5cd17d11e7d6f42783ad0c13cd1282045d0bfd1c806e0f2af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\geometry-probe\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "befb43d55cf20dbdd26fd6fb0629275a9d38f61103f4aeced7b2042b1e3def99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-c\\dissection\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.10d",
+      "bytes": 913728,
+      "sha256": "687b9c98f37031159d64edf647e7fd859241618a37b84f654354c170cc602482"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-c\\dissection\\export\\dissection\\native-neurocoel-and-cardiac-loop.10d",
+      "bytes": 973952,
+      "sha256": "f44322ef561fbf4c888b10706a7e4aa1a9616cc2cc09355be8dcf523dbbf8926"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-c\\dissection\\export\\dissection\\trilaminar-disc-exploded.10d",
+      "bytes": 1896832,
+      "sha256": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-b\\native-field-0\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "c4097c69bdd14ec88aab13563a11a13be26de294385ffbeec67afdf15acac5cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-b\\native-field-0\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 790656,
+      "sha256": "e7074429f562d4e9888247d9752ba25b0ac12401bf13e13daf5a4e77e437688c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-2\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 677632,
+      "sha256": "596dd78b5f9d735c93f8d8531f53d7466a534e733cb884bb71665fffc12ebefc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-1\\export\\primitive-looping-heart-tube-lumen.10d",
+      "bytes": 314048,
+      "sha256": "e83c8a9dd2130bdc8eb917d1a7c50f178b1ada5786654e40cb175d39b121933d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-0\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 784768,
+      "sha256": "5eb40702142f3f31eb703dd072a71c52c505cf8add6524e700dd12e80edbdc42"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-0\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 792960,
+      "sha256": "1db120b889fe267ae4a6a2fb4fe57c3503865144d9da5ecf9b0b4b4dccbeb817"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 338048,
+      "sha256": "fc635049401d00eb9ae38b3048c6d7c01161b1e6295f5968e9e753c39997fc13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 110592,
+      "sha256": "a987d415df61d3ae3a639bd008ce348c7d91579fad9acba7995e8146c1f60539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "a5499d4de718b1a1d93359705af76684ac0d73140ae7a97595e002458e2f8a57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "7812454e84662de5cd17d11e7d6f42783ad0c13cd1282045d0bfd1c806e0f2af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-b\\geometry-probe\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "29fa72ec82d235daeb1158f8e6d1cb03c67cc35604b963a0fdf8a31055e369c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 336896,
+      "sha256": "42f221aed75a60e4daa92b3e6d9b91d6ed1c46bc48d2a57ea7e4a7462b2e6eaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 110592,
+      "sha256": "a987d415df61d3ae3a639bd008ce348c7d91579fad9acba7995e8146c1f60539"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "6edfdb5bd65ce1cf33a8dea7ae054075caecb72de7a3ba1c41d089742ef7ee01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "a5499d4de718b1a1d93359705af76684ac0d73140ae7a97595e002458e2f8a57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "7812454e84662de5cd17d11e7d6f42783ad0c13cd1282045d0bfd1c806e0f2af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "37999b88d75aaf72b463e87be425b208d75a128372d71a5271b255c10be930c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "1c5c92e74d375425f851fef478299edd3837fea00b330fd6d2fd698e3897f786"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "3cd6b37db871d7c9eee390980ace65c9b7e412b17e867afa74c4abb8cc495470"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\probe-a\\geometry-probe\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 440448,
+      "sha256": "81e21a19501b608b631c9a2f416f6f3c45a8d83b5f53e5a0247f6eea264cd4dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\Closing-neural-tube-neurocoel-lumen.10d",
+      "bytes": 782464,
+      "sha256": "c078d9e5039ac7eac47bb681a94bd07b9aacc753e3b2bdb8f0655afe1a17bac8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.10d",
+      "bytes": 790656,
+      "sha256": "e54a0096acd40ca4eb685efba1f6f27a7b2daec24168fe6a776221a13b9dc046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\intraembryonic-coelomic-pericardial-cavity.10d",
+      "bytes": 673024,
+      "sha256": "d283ee7e18f5c0d56a8413ddc616f13af3631f2a44482253dfd35c74160657fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\primitive-looping-heart-tube-lumen.10d",
+      "bytes": 314048,
+      "sha256": "61ec5faa228fc427d96e8435a5891119295eabbe8cde39e78a4fe6da90cb9793"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\body-wall.10d",
+      "bytes": 1119872,
+      "sha256": "c393261fcd06d08afed202cb8c53937f543e7b586455ad40f05ec94dac8d5bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\cardiac-jelly.10d",
+      "bytes": 112000,
+      "sha256": "f50d9b06c24d5fd4c6df6bceb5918d189a2189f6b11154a04a5ed1a475591064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\coelom-cutter.10d",
+      "bytes": 76800,
+      "sha256": "5073eda968ceb672b8661bb1bd8f9ed3f2a47bb0174c428b95d1de7ce7ae722d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\cs10-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "3fcdccf6dc07340d38c2c595785c132e9c428ea682cf4c0cac9700ffae74a10e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\cs11-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "75dd5ad6b755e328b3474ffff59e341711aac9219ab82baedbd7466d9faa65c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\cs12-neuropore-topology.10d",
+      "bytes": 53120,
+      "sha256": "f99d9f2363bb3672183caf2d0b123f390aeca051ffc39d7eba23b1575b81b9a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\heart-cutter.10d",
+      "bytes": 54208,
+      "sha256": "001549398ede78d5b3cea5642a343af6b23d7cc17108b8aca3ecffdc6ab1bc10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\myocardium.10d",
+      "bytes": 111360,
+      "sha256": "7a62cda89c519a58d18d787f6d0d01f7bfd6c514e56a395c5f7435b9e61fa617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\neural-cutter.10d",
+      "bytes": 65984,
+      "sha256": "b109c921157c89b5cac24ddd2d4d1404fe581a83d8108ef723aa2937dcfdab33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\anatomy-witness\\registered-heart.10d",
+      "bytes": 111360,
+      "sha256": "e1bde312c704405a3e74f398cca797169f1bffd6af3ae232ec6a89121df1c463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\diagnostics\\unassigned-mixed-compartment-source.10d",
+      "bytes": 782528,
+      "sha256": "60776958312ec12e590570497af8dbe47134ef86e9e001bb2fa04cfdbb7e8ea6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\dissection\\looping-heart-myocardium-jelly-and-lumen.10d",
+      "bytes": 921664,
+      "sha256": "e55c8c1137929296221dad5709387e77dd2bfa290f848cae2fb15536b9518d18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\dissection\\native-neurocoel-and-cardiac-loop.10d",
+      "bytes": 973952,
+      "sha256": "0a5f5443f5b191f75c543659b8e8633eb212fa7906025a4dd54b9e856ccf57bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\dissection\\trilaminar-disc-exploded.10d",
+      "bytes": 1896832,
+      "sha256": "d41f32bdfa81cfce8a97f36a165db91efb0e1de9958bbc7010dadc85679fbebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\stages\\cs07-trilaminar-gastrulation-disc.10d",
+      "bytes": 108160,
+      "sha256": "ec6e294be0980590b8078e4d86bf63ea87570a3b6bf810493272527c0ce2ad13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\stages\\cs08-neural-plate-disc.10d",
+      "bytes": 108096,
+      "sha256": "e236cd88b307411a93f09098ffbb941c788e085cc7743bffe022e2063861b22b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\stages\\cs09-head-fold-and-first-somites.10d",
+      "bytes": 108160,
+      "sha256": "0a7fb7e86217e2e50be367cfd1aad16b5639bfc1e0e6abc8a530c695143c01d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\stages\\cs10-folded-embryo-open-neuropores.10d",
+      "bytes": 90624,
+      "sha256": "262e6a6a4dbcdd2767cc15114aa8caec8f808e7db3e8c564bd45a7a325434bc5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\stages\\cs11-folded-embryo-rostral-closure.10d",
+      "bytes": 127488,
+      "sha256": "fc2e9daf00c89a0a7e00843197cf09348388304c0be527062ed2fcf2f9270f93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\stages\\cs12-folded-embryo-caudal-closure.10d",
+      "bytes": 164352,
+      "sha256": "b734769bda81a0ee5a31b9159b9effa1dabd94b8a86b031cd9f5c4f3fd78831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\stages\\cs13-folded-embryo-closed-neurocoel.10d",
+      "bytes": 441600,
+      "sha256": "b37740aad6439f0b545dcd0c8f8822855f33018bfb19ac8098afb85ce5ef276e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-provisional-unrefined\\element.q42",
+      "bytes": 14570,
+      "sha256": "af2707b4ef3a2ce80855ed1583dee9f82a94252097be5bdf3e5fa6efb49b90ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-provisional-unrefined\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.q42",
+      "bytes": 14570,
+      "sha256": "9e39612a0679a2d520ffcf9ec4269f4bb4717e2b34e843919236f2fcfd58a3f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\element.q42",
+      "bytes": 14813,
+      "sha256": "190899aec9649b9a52e71664b13ad4ee4b4d98ff7c9095399c6626f809979163"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.q42",
+      "bytes": 14813,
+      "sha256": "8072922ad3c3567f750bb9cdbd277f8a418c6f95b5296ee2a7705fb33fe8ddde"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 14813,
+      "sha256": "190899aec9649b9a52e71664b13ad4ee4b4d98ff7c9095399c6626f809979163"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\semantics\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.q42",
+      "bytes": 14813,
+      "sha256": "8072922ad3c3567f750bb9cdbd277f8a418c6f95b5296ee2a7705fb33fe8ddde"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\semantics\\element.q42",
+      "bytes": 14813,
+      "sha256": "190899aec9649b9a52e71664b13ad4ee4b4d98ff7c9095399c6626f809979163"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\semantics\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.q42",
+      "bytes": 14813,
+      "sha256": "8072922ad3c3567f750bb9cdbd277f8a418c6f95b5296ee2a7705fb33fe8ddde"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 15133,
+      "sha256": "f678d4a230aef7d974a0baf6a5c4960fd45e000a20d1703e2c7f33d65570b3eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\semantics\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.q42",
+      "bytes": 15133,
+      "sha256": "e196c5913e4296998ace21c448cf354d90a485a24b3842d55175e3aae389b2ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 15133,
+      "sha256": "f678d4a230aef7d974a0baf6a5c4960fd45e000a20d1703e2c7f33d65570b3eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\export\\semantics\\human-embryo-cs07-to-cs13-primitive-streak-neurulation-somites-and-looping-heart-tube-skl2.q42",
+      "bytes": 15133,
+      "sha256": "e196c5913e4296998ace21c448cf354d90a485a24b3842d55175e3aae389b2ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1269,
+      "sha256": "8b4d53c0418c0ef7f3cff6edefff637ac94c3e5786eea6921c59c1275c009c9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1269,
+      "sha256": "8b4d53c0418c0ef7f3cff6edefff637ac94c3e5786eea6921c59c1275c009c9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1269,
+      "sha256": "8b4d53c0418c0ef7f3cff6edefff637ac94c3e5786eea6921c59c1275c009c9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-0\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1269,
+      "sha256": "8b4d53c0418c0ef7f3cff6edefff637ac94c3e5786eea6921c59c1275c009c9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-neutral-diagnostics\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1270,
+      "sha256": "d747ead9d361f301a6967e00301b175ee6602b49f8978294ba129403826253bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\native-field-0\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1269,
+      "sha256": "c95948cfceda915b3094396fc213cf2c16dd82904bc6eabf8e583254af10e6f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-b\\native-field-0\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1269,
+      "sha256": "83f2f890f915443ebaacf8e786600dec1acda1709f0c401fce77d662be752760"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-0\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1269,
+      "sha256": "c8b9e66196584beae006c83d93ac7142bebb5ceb36aae678ac84e370afeb42a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\diagnostics\\midsagittal-neurulation-heart-loop.json",
+      "bytes": 1270,
+      "sha256": "d747ead9d361f301a6967e00301b175ee6602b49f8978294ba129403826253bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\strict\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\section-sources\\Closing-neural-tube-neurocoel-lumen\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\retained-mislabeled-diagnostic-canonical\\canonical\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-thicker\\native-field-0\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-direct\\native-field-0\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "7ab4a643635ffdcba1641a80311ef58810a801a832db48ca3695eb02ba52194f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-b\\native-field-0\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "dedbe98d9411f0912eceff9e980e8d2c5a6e9325eee551c51446152ba1b001ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\proof-a\\native-field-0\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "c5e5e8fd3e2eeda4d106492cb44e1ebb2f71af55d6fcdeec723f16016a789c21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\embryo-cs07-cs13-r2\\canonical\\strict\\export\\sections\\coronal-somites-neural-groove.json",
+      "bytes": 1268,
+      "sha256": "f3ba9f2aec2be1a7a0a30ae4b4b0146862c9a2f4e369ffc8718306bab9fbbd0a"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
